@@ -2,6 +2,10 @@
 
 Listed below are changes made to the class compared to the PDF for the PF2e remaster, Foundryvtt compatibility or balance reasons:
 
+## Common changes and reasoning:
+- Passives turned into new actions
+  - it is easier to play when the highest tier action is used and posted to chat rather than having to fetch the separate Passive for that action
+
 ## Base Class Changes :
 - Class Hit points per Level : 8 -> 10
   - Raised HP to other martials to allow the warlord to be on the frontline more safely
@@ -37,4 +41,6 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
   - Athletic Command (level 6)
   - Aura of Physicality (level 8)
 - Modified Nimble Teamwork (level 8) to be a replacement of Shifting Assault (level 1)
+  - New separate Action rather than upgrading the lower level action
+- Modified Debilitating Strike (level 16) to be a replacement of Dazing Strike (level 4)
   - New separate Action rather than upgrading the lower level action
