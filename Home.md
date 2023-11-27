@@ -27,7 +27,7 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
   - Wolf Pack Tactic (Level 6)
   - Debilitating Strike (level 16)
 - Modified Shielding Bastion (level 14) to be a replacement of Friendly Shield (Level 1)
-  - New action rather than upgrading the old action
+  - New separate action rather than upgrading the lower level action
   - Now acts as an Aura as it affects all allies surrounding the Warlord
   - Warlord unaffected by Aura needs his own Raise a shield + Effect for the bonus to Reflexes
 - Adjusted Traits Charge with Me (Level 4)
@@ -36,3 +36,5 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
   - Athletic Leadership (level 2)
   - Athletic Command (level 6)
   - Aura of Physicality (level 8)
+- Modified Nimble Teamwork (level 8) to be a replacement of Shifting Assault (level 1)
+  - New separate Action rather than upgrading the lower level action
