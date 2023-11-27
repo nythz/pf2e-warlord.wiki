@@ -1,5 +1,5 @@
 # List of Changes from u/Fanatic66 Warlord v4.5.1
-Listed bellow are changes made to the class compared to the PDF for the PF2e remaster, Foundryvtt compatibility or balance reasons:
+Listed below are changes made to the class compared to the PDF for the PF2e remaster, Foundryvtt compatibility or balance reasons:
 ---
 ### Base Class Changes :
 - Class Hit points per Level : 8 -> 10
