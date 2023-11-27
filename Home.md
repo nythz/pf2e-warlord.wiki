@@ -20,4 +20,18 @@
   - to differenciate from the level 11 feature of the same name
 ---
 ### Feat Changes :
--
+- Updated Flat-Footed text to Off Guard as per the Remaster on multiple feats :
+  - Dreadful Threat (Imposing Feature)
+  - Dazing Strike (level 2)
+  - Wolf Pack Tactic (Level 6)
+  - Debilitating Strike (level 16)
+- Modified Shielding Bastion (level 14) to be a replacement of Friendly Shield (Level 1)
+  - New action rather than upgrading the old action
+  - Now acts as an Aura as it affects all allies surrounding the Warlord
+  - Warlord unaffected by Aura needs his own Raise a shield + Effect for the bonus to Reflexes
+- Adjusted Traits Charge with Me (Level 4)
+  - Removed the open trait as per the Remaster
+- Added Reposition to the choices of Athletic Feats
+  - Athletic Leadership (level 2)
+  - Athletic Command (level 6)
+  - Aura of Physicality (level 8)
