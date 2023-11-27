@@ -1,8 +1,8 @@
 # List of Changes from u/Fanatic66 Warlord v4.5.1
 
 Listed below are changes made to the class compared to the PDF for the PF2e remaster, Foundryvtt compatibility or balance reasons:
----
-### Base Class Changes :
+
+## Base Class Changes :
 - Class Hit points per Level : 8 -> 10
   - Raised HP to other martials to allow the warlord to be on the frontline more safely
 - Heavy Armor : Untrained -> Trained
@@ -20,7 +20,7 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
 - Renamed Greater Aura (level 17) to Supreme Aura (Level 17)
   - to differenciate from the level 11 feature of the same name
 ---
-### Feat Changes :
+## Feat Changes :
 - Updated Flat-Footed text to Off Guard as per the Remaster on multiple feats :
   - Dreadful Threat (Imposing Feature)
   - Dazing Strike (level 2)
