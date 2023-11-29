@@ -1,8 +1,8 @@
 # List of Changes from u/Fanatic66 Warlord v4.5.1
 
-Listed below are changes made to the class compared to the PDF for the PF2e remaster, Foundryvtt compatibility or balance reasons:
+Listed below are changes made to the class compared to the PDF for the PF2e remaster, Foundry VTT compatibility or balance reasons:
 
-## Common changes and reasoning:
+## Common changes:
 - Singular Passive action upgrades turned into new actions
   - It is easier to play when the highest tier action is used and posted to chat rather than having to fetch the separate Passive for that action
 
