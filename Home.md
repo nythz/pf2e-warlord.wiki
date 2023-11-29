@@ -19,7 +19,7 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
 - Moved Hardy Warlord ( Fortitude mastery + success->crit ) to level 13
 - Removed Weapon Specialization (level 13)
 - Added Warlord Weapon Mastery, level 15 class feature
-  - A lot of Warlord effects are dependant of hitting a target, such as lead by example
+  - A lot of Warlord effects are dependant of hitting a target, such as lead by example, so getting +2 to attack rolls rather than +2 to damage makes it more likely to land those buffing hits
   - Weapon Mastery at level 15 is 2 level behind other martials like the expertise but allows the warlord to still keep up at higher levels
 - Renamed Greater Aura (level 17) to Supreme Aura (Level 17)
   - to differenciate from the level 11 feature of the same name
