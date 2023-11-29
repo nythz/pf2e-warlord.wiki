@@ -3,8 +3,8 @@
 Listed below are changes made to the class compared to the PDF for the PF2e remaster, Foundryvtt compatibility or balance reasons:
 
 ## Common changes and reasoning:
-- Passives turned into new actions
-  - it is easier to play when the highest tier action is used and posted to chat rather than having to fetch the separate Passive for that action
+- Singular Passive action upgrades turned into new actions
+  - It is easier to play when the highest tier action is used and posted to chat rather than having to fetch the separate Passive for that action
 
 ## Base Class Changes :
 - Class Hit points per Level : 8 -> 10
@@ -33,7 +33,7 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
 - Modified Shielding Bastion (level 14) to be a replacement of Friendly Shield (Level 1)
   - New separate action rather than upgrading the lower level action
   - Now acts as an Aura as it affects all allies surrounding the Warlord
-  - Warlord unaffected by Aura needs his own Raise a shield + Effect for the bonus to Reflexes
+  - Warlord unaffected by Aura needs his own Raise a shield + Self-applied Effect for the bonus to Reflexes
 - Adjusted Traits Charge with Me (Level 4)
   - Removed the open trait as per the Remaster
 - Added Reposition to the choices of Athletic Feats
