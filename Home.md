@@ -48,3 +48,5 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
   - Now gives twice the amount of your leadership dice ( 4 at 8(feat level), 6 at 9, 8 at 13, 10 at 17)
     - 5 felt too low for level 17 while 5d6 is 1d6 less than swashbuckler's bleeding finisher but due to the strength of the combo with magical follow through might be too much when hitting weaknesses or stacking persistent damage with different elements
   - _**This is highly likely to change after further play test and feedback**_
+- Combined level 8 Style Auras into a single feat that gives all related aura bonuses when taken
+  - It is already feat-expensive to have multiple leadership styles, this should sweeten the idea a bit
