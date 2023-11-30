@@ -50,3 +50,5 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
   - _**This is highly likely to change after further play test and feedback**_
 - Combined level 8 Style Auras into a single feat that gives all related aura bonuses when taken
   - It is already feat-expensive to have multiple leadership styles, this should sweeten the idea a bit
+- Added Warlord's Comfort as a free action in place of Fearless Presence's additional ability
+  - Same Effect, but separate to make it easier to link to again when effective
