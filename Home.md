@@ -45,8 +45,9 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
 - Modified Debilitating Strike (level 16) to be a replacement of Dazing Strike (level 4)
   - New separate Action rather than upgrading the lower level action
 - Buffed Bleeding follow through (level 8)
-  - Now gives twice the amount of your leadership dice ( 4 at 8(feat level), 6 at 9, 8 at 13, 10 at 17)
+  - Now gives thrice the amount of your leadership dices as persistent damage ( 6 at 8(feat level), 9 at 9, 12 at 13, 15 at 17)
     - 5 felt too low for level 17 while 5d6 is 1d6 less than swashbuckler's bleeding finisher but due to the strength of the combo with magical follow through might be too much when hitting weaknesses or stacking persistent damage with different elements
+    - 3 * Leadership Dice count is slightly worse than the full dice rolls' average
   - _**This is highly likely to change after further play test and feedback**_
 - Combined level 8 Style Auras into a single feat that gives all related aura bonuses when taken
   - It is already feat-expensive to have multiple leadership styles, this should sweeten the idea a bit
