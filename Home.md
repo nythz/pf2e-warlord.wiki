@@ -53,3 +53,5 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
   - It is already feat-expensive to have multiple leadership styles, this should sweeten the idea a bit
 - Added Warlord's Comfort as a free action in place of Fearless Presence's additional ability
   - Same Effect, but separate to make it easier to link to again when effective
+- Added Visual And Auditory Traits to Commander's Strike (level 2)
+  - Aligns with other order type feats and makes it possible to be limited with darkness/silence effects
