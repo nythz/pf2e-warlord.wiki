@@ -8,7 +8,7 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
 ---
 ## Base Class Changes :
 - Class Hit points per Level : 8 -> 10
-  - Raised HP to other martials to allow the warlord to be on the frontline more safely
+  - Raised HP to the same as other martials to allow the warlord to be on the frontline more safely
 - Heavy Armor : Untrained -> Trained
   - Added basic heavy armor proficiency to allow warlords to be on the frontline with less Multiple ability dependency
 - Starting Skills : 3 -> 5
