@@ -10,9 +10,9 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
 - Class Hit points per Level : 8 -> 10
   - Raised HP to other martials to allow the warlord to be on the frontline more safely
 - Heavy Armor : Untrained -> Trained
-  - Added basic heavy armor proficiency to allow warlords to be on the frontline with less Multiple ability depedency
+  - Added basic heavy armor proficiency to allow warlords to be on the frontline with less Multiple ability dependency
 - Starting Skills : 3 -> 5
-  - Increased base skill ammount to allow more versatibility
+  - Increased base skill amount to allow more versatility
 - Added Class Feature : Shield Block
   - Warlord has many shield related feats but doesn't have shield block
   - Added shield block to remove the feat tax to be able to use the shield feats
@@ -22,7 +22,7 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
   - A lot of Warlord effects are dependant of hitting a target, such as lead by example, so getting +2 to attack rolls rather than +2 to damage makes it more likely to land those buffing hits
   - Weapon Mastery at level 15 is 2 level behind other martials like the expertise but allows the warlord to still keep up at higher levels
 - Renamed Greater Aura (level 17) to Supreme Aura (Level 17)
-  - to differenciate from the level 11 feature of the same name
+  - to differentiate from the level 11 feature of the same name
 ---
 ## Feat Changes :
 - Updated Flat-Footed text to Off Guard as per the Remaster on multiple feats :
