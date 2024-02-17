@@ -5,6 +5,7 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
 ## Common changes:
 - Singular Passive action upgrades turned into new actions
   - It is easier to play when the highest tier action is used and posted to chat rather than having to fetch the separate Passive for that action
+  - If a way to automate the action is found, the passive will be reintegrated into the main action to reduce redundant available actions
 ---
 ## Base Class Changes :
 - Class Hit points per Level : 8 -> 10
