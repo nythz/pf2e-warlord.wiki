@@ -52,3 +52,10 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
   - Same Effect, but separate to make it easier to link to again when effective
 - Added Visual And Auditory Traits to Commander's Strike (level 2)
   - Aligns with other order type feats and makes it possible to be limited with darkness/silence effects
+- Exemplar of command raised from level 18 feat to level 20 feat to match similar vanilla classes feats
+- Final Stand(feat 20)'s bonus to AC/Saving throws reduced to +2
+- Final Stand(feat 20)'s resistance to all damage reduced to 5
+- Focus Fire(feat 20)'s change target action has been changed to a single action with the command trait
+- Focus Fire(feat 20)'s Bonus Damage can only be activated once per character on the Focused Target
+- Legendary Push(feat 20)'s quickened has be reduced to 1 extra action without limits on its usage
+- Defy Death (Feat 18) has been renamed to Keep Fighting!
