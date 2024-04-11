@@ -58,3 +58,4 @@ Listed below are changes made to the class compared to the PDF for the PF2e rema
 - Focus Fire(feat 20)'s Bonus Damage can only be activated once per character on the Focused Target
 - Legendary Push(feat 20)'s quickened has be reduced to 1 extra action without limits on its usage
 - Defy Death (Feat 18) has been renamed to Keep Fighting!
+- Added Hybrid Commands (Feat 10) and Hybrid Reactions (Feat 14) to have a way to obtain other leadership styles' special actions at a cost
